@@ -24,7 +24,6 @@ class User(db.Model):
             "email": self.email
         }
 
-
 class Planet(db.Model):
     __tablename__ = "planet"
 
