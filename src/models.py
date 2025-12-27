@@ -23,6 +23,26 @@ class User(db.Model):
             "id": self.id,
             "email": self.email
         }
+    asdasd
+    asd
+
+    asd
+    asd
+    d
+    a
+    ads
+    dsa
+
+    da
+    sd
+    a
+    sd
+    a
+    sd
+    as
+    d
+    as
+    d
 class Planet(db.Model):
     __tablename__ = "planet"
 
