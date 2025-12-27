@@ -144,8 +144,6 @@ def delete_favorite_people(people_id):
     return jsonify({"message": "People favorite deleted"}), 200
 
 
-
-
 # this only runs if `$ python src/app.py` is executed
 if __name__ == '__main__':
     PORT = int(os.environ.get('PORT', 3000))
